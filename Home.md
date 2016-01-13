@@ -16,6 +16,9 @@ Se podrán instalar en cualquier módulo, siempre y cuando dentro de la carpeta 
         * El nombre con el que aparecerá en la plataforma OpenErp para identificar el reporte.
 ***
 Nota:No se pueden Cambiar los documentos con terminación nombre.py y nombre_view.xml en conjunto con los nombres a los objetos.
+
 Nota: La carpeta del módulo debe tener el nombre de el mismo módulo y es así como se encontrará en el sistema para poder ser instalado.
+
 Nota:En la plataforma OpenErp debe ser instalado el módulo "motor de informes webkit", para que los reportes puedan ser visualizados, al igual que la configuración del webkit_path en parámetros del sistema. 
+
 Nota: Es necesario que el reporte sea mandado a llamar en el archivo openerp.py de la carpeta del módulo para que se pueda ver en el módulo el reporte que se desea realizar.
