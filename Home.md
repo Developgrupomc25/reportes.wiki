@@ -15,6 +15,7 @@ Se podrán instalar en cualquier módulo, siempre y cuando dentro de la carpeta 
         * La ruta del reporte
         * El nombre con el que aparecerá en la plataforma OpenErp para identificar el reporte.
 ***
+
 Nota:No se pueden Cambiar los documentos con terminación nombre.py y nombre_view.xml en conjunto con los nombres a los objetos.
 
 Nota: La carpeta del módulo debe tener el nombre de el mismo módulo y es así como se encontrará en el sistema para poder ser instalado.
