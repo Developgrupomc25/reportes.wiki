@@ -18,7 +18,7 @@ Se podrán instalar en cualquier módulo, siempre y cuando dentro de la carpeta 
 
 Nota:No se pueden Cambiar los documentos con terminación nombre.py y nombre_view.xml en conjunto con los nombres a los objetos.
 
-Nota: La carpeta del módulo debe tener el nombre de el mismo módulo y es así como se encontrará en el sistema para poder ser instalado.
+Nota: La carpeta de los reportes debe estar dentro de la carpeta del módulo, el cuál  debe tener el nombre del mismo módulo y es así como se encontrará en el sistema para poder ser instalado.
 
 Nota:En la plataforma OpenErp debe ser instalado el módulo "motor de informes webkit", para que los reportes puedan ser visualizados, al igual que la configuración del webkit_path en parámetros del sistema. 
 
